@@ -1,0 +1,9 @@
+# build and private working files never leave this machine
+work/
+STATUS.md
+obj/
+bin/
+target/
+*.log
+._*
+.DS_Store

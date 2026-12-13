@@ -1,0 +1,7 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><TargetFramework>netstandard2.1</TargetFramework><AssemblyName>Cs2Mac</AssemblyName><Nullable>disable</Nullable></PropertyGroup>
+  <ItemGroup>
+    <Reference Include="UnityEngine.CoreModule"><HintPath>$(GameManaged)/UnityEngine.CoreModule.dll</HintPath><Private>false</Private></Reference>
+      <Reference Include="Game;Colossal.UI.Binding;Colossal.Core;Colossal.Localization;Colossal.IO.AssetDatabase;UnityEngine.JSONSerializeModule;Unity.RenderPipelines.HighDefinition.Runtime;Unity.RenderPipelines.Core.Runtime;Colossal.Mathematics;Unity.Mathematics;Unity.Entities;Unity.Collections;Unity.Burst;UnityEngine.VFXModule;UnityEngine.ImageConversionModule;Unity.InputSystem"><HintPath>$(GameManaged)/%(Identity).dll</HintPath><Private>false</Private></Reference>
+  </ItemGroup>
+</Project>

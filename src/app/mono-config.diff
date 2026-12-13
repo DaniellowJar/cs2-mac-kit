@@ -1,0 +1,72 @@
+@@ -35,6 +35,9 @@
+ 	<dllmap dll="libcups" target="libcups.dylib" os="osx"/>
+ 	<dllmap dll="i:kernel32.dll">
+ 		<dllentry dll="__Internal" name="CopyMemory" target="mono_win32_compat_CopyMemory"/>
++		<dllentry dll="libw32extra.dylib" name="RemoveDirectory" target="RemoveDirectory"/>
++		<dllentry dll="libw32extra.dylib" name="RemoveDirectoryA" target="RemoveDirectoryA"/>
++		<dllentry dll="libw32extra.dylib" name="RemoveDirectoryW" target="RemoveDirectoryW"/>
+ 		<dllentry dll="__Internal" name="FillMemory" target="mono_win32_compat_FillMemory"/>
+ 		<dllentry dll="__Internal" name="MoveMemory" target="mono_win32_compat_MoveMemory"/>
+ 		<dllentry dll="__Internal" name="ZeroMemory" target="mono_win32_compat_ZeroMemory"/>
+@@ -50,4 +53,61 @@
+ 	the BCL code that relies on this can work on windows7 again.  This functionality that does not work without this workaround includes NamedServerPipeStream.
+ 	-->
+ 	<dllmap dll="api-ms-win-core-threadpool-l1-2-0.dll" target="kernel32.dll" os="windows"/>
++
++	<!--REA-DLLMAPN-->
++	<dllmap dll="kernel32.dll" target="libwin32compat.dylib" />
++	<dllmap dll="kernel32" target="libwin32compat.dylib" />
++	<dllmap dll="Kernel32.dll" target="libwin32compat.dylib" />
++	<dllmap dll="Kernel32" target="libwin32compat.dylib" />
++	<dllmap dll="user32.dll" target="libwin32compat.dylib" />
++	<dllmap dll="user32" target="libwin32compat.dylib" />
++	<dllmap dll="User32.dll" target="libwin32compat.dylib" />
++	<dllmap dll="advapi32.dll" target="libwin32compat.dylib" />
++	<dllmap dll="advapi32" target="libwin32compat.dylib" />
++	<dllmap dll="Advapi32.dll" target="libwin32compat.dylib" />
++	<dllmap dll="shell32.dll" target="libwin32compat.dylib" />
++	<dllmap dll="shell32" target="libwin32compat.dylib" />
++	<dllmap dll="Shell32.dll" target="libwin32compat.dylib" />
++	<dllmap dll="steam_api64" target="libsteam_api.dylib" />
++	<dllmap dll="steam_api64.dll" target="libsteam_api.dylib" />
++	<dllmap dll="BCrypt.dll" target="libwin32compat.dylib" />
++	<dllmap dll="bcrypt.dll" target="libwin32compat.dylib" />
++	<dllmap dll="BCrypt" target="libwin32compat.dylib" />
++	<dllmap dll="ncrypt.dll" target="libwin32compat.dylib" />
++	<dllmap dll="crypt32.dll" target="libwin32compat.dylib" />
++	<dllmap dll="Crypt32.dll" target="libwin32compat.dylib" />
++	<dllmap dll="secur32.dll" target="libwin32compat.dylib" />
++	<dllmap dll="Secur32.dll" target="libwin32compat.dylib" />
++	<dllmap dll="ntdll.dll" target="libwin32compat.dylib" />
++	<dllmap dll="ntdll" target="libwin32compat.dylib" />
++	<dllmap dll="NTDLL.DLL" target="libwin32compat.dylib" />
++	<dllmap dll="winmm.dll" target="libwin32compat.dylib" />
++	<dllmap dll="winmm" target="libwin32compat.dylib" />
++	<dllmap dll="psapi.dll" target="libwin32compat.dylib" />
++	<dllmap dll="psapi" target="libwin32compat.dylib" />
++	<dllmap dll="dbghelp.dll" target="libwin32compat.dylib" />
++	<dllmap dll="dbghelp" target="libwin32compat.dylib" />
++	<dllmap dll="iphlpapi.dll" target="libwin32compat.dylib" />
++	<dllmap dll="iphlpapi" target="libwin32compat.dylib" />
++	<dllmap dll="ws2_32.dll" target="libwin32compat.dylib" />
++	<dllmap dll="ws2_32" target="libwin32compat.dylib" />
++	<dllmap dll="userenv.dll" target="libwin32compat.dylib" />
++	<dllmap dll="userenv" target="libwin32compat.dylib" />
++	<dllmap dll="ole32.dll" target="libwin32compat.dylib" />
++	<dllmap dll="ole32" target="libwin32compat.dylib" />
++	<dllmap dll="shlwapi.dll" target="libwin32compat.dylib" />
++	<dllmap dll="shlwapi" target="libwin32compat.dylib" />
++	<dllmap dll="version.dll" target="libwin32compat.dylib" />
++	<dllmap dll="version" target="libwin32compat.dylib" />
++	<dllmap dll="comctl32.dll" target="libwin32compat.dylib" />
++	<dllmap dll="comctl32" target="libwin32compat.dylib" />
++	<dllmap dll="gdi32.dll" target="libwin32compat.dylib" />
++	<dllmap dll="gdi32" target="libwin32compat.dylib" />
++	<dllmap dll="imm32.dll" target="libwin32compat.dylib" />
++	<dllmap dll="imm32" target="libwin32compat.dylib" />
++	<dllmap dll="dwmapi.dll" target="libwin32compat.dylib" />
++	<dllmap dll="dwmapi" target="libwin32compat.dylib" />
++	<dllmap dll="powrprof.dll" target="libwin32compat.dylib" />
++	<dllmap dll="powrprof" target="libwin32compat.dylib" />
++	<!--/REA-DLLMAPN-->
+ </configuration>

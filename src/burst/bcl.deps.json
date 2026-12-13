@@ -1,0 +1,157 @@
+{
+ "runtimeTarget": {
+  "name": ".NETCoreApp,Version=v8.0"
+ },
+ "targets": {
+  ".NETCoreApp,Version=v8.0": {
+   "bcl/1.8.27": {
+    "runtime": {
+     "bcl.exe": {},
+     "Burst.Backend.dll": {
+      "assemblyVersion": "1.0.0.0",
+      "fileVersion": "1.0.0.0"
+     },
+     "Burst.Compiler.IL.dll": {
+      "assemblyVersion": "1.0.0.0",
+      "fileVersion": "1.0.0.0"
+     },
+     "Google.Protobuf.dll": {
+      "assemblyVersion": "3.30.2.0",
+      "fileVersion": "3.30.2.0"
+     },
+     "Grpc.Core.Api.dll": {
+      "assemblyVersion": "2.0.0.0",
+      "fileVersion": "2.0.0.0"
+     },
+     "Grpc.Net.Common.dll": {
+      "assemblyVersion": "2.0.0.0",
+      "fileVersion": "2.0.0.0"
+     },
+     "Microsoft.Bcl.AsyncInterfaces.dll": {
+      "assemblyVersion": "9.0.0.7",
+      "fileVersion": "9.0.0.7"
+     },
+     "Microsoft.Experimental.Collections.dll": {
+      "assemblyVersion": "1.0.6.0",
+      "fileVersion": "1.0.6.0"
+     },
+     "Microsoft.Win32.Registry.dll": {
+      "assemblyVersion": "5.0.0.0",
+      "fileVersion": "5.0.0.0"
+     },
+     "Smash.dll": {
+      "assemblyVersion": "0.3.0.0",
+      "fileVersion": "0.3.0.0"
+     },
+     "System.Buffers.dll": {
+      "assemblyVersion": "4.0.3.0",
+      "fileVersion": "4.0.3.0"
+     },
+     "System.Collections.Immutable.dll": {
+      "assemblyVersion": "8.0.0.0",
+      "fileVersion": "8.0.0.0"
+     },
+     "System.Data.Common.dll": {
+      "assemblyVersion": "4.2.0.0",
+      "fileVersion": "4.2.0.0"
+     },
+     "System.Diagnostics.StackTrace.dll": {
+      "assemblyVersion": "4.1.0.0",
+      "fileVersion": "4.1.0.0"
+     },
+     "System.Diagnostics.Tracing.dll": {
+      "assemblyVersion": "4.2.0.0",
+      "fileVersion": "4.2.0.0"
+     },
+     "System.Globalization.Extensions.dll": {
+      "assemblyVersion": "4.1.0.0",
+      "fileVersion": "4.1.0.0"
+     },
+     "System.IO.Compression.dll": {
+      "assemblyVersion": "4.2.0.0",
+      "fileVersion": "4.2.0.0"
+     },
+     "System.Memory.dll": {
+      "assemblyVersion": "4.0.1.2",
+      "fileVersion": "4.0.1.2"
+     },
+     "System.Net.Http.dll": {
+      "assemblyVersion": "4.2.0.0",
+      "fileVersion": "4.2.0.0"
+     },
+     "System.Net.Sockets.dll": {
+      "assemblyVersion": "4.2.0.0",
+      "fileVersion": "4.2.0.0"
+     },
+     "System.Numerics.Vectors.dll": {
+      "assemblyVersion": "4.1.4.0",
+      "fileVersion": "4.1.4.0"
+     },
+     "System.Reflection.Metadata.dll": {
+      "assemblyVersion": "8.0.0.1",
+      "fileVersion": "8.0.0.1"
+     },
+     "System.Runtime.CompilerServices.Unsafe.dll": {
+      "assemblyVersion": "6.0.3.0",
+      "fileVersion": "6.0.3.0"
+     },
+     "System.Runtime.Serialization.Primitives.dll": {
+      "assemblyVersion": "4.2.0.0",
+      "fileVersion": "4.2.0.0"
+     },
+     "System.Security.Cryptography.Algorithms.dll": {
+      "assemblyVersion": "4.3.0.0",
+      "fileVersion": "4.3.0.0"
+     },
+     "System.Security.SecureString.dll": {
+      "assemblyVersion": "4.1.0.0",
+      "fileVersion": "4.1.0.0"
+     },
+     "System.Threading.Channels.dll": {
+      "assemblyVersion": "9.0.0.7",
+      "fileVersion": "9.0.0.7"
+     },
+     "System.Threading.Overlapped.dll": {
+      "assemblyVersion": "4.1.0.0",
+      "fileVersion": "4.1.0.0"
+     },
+     "System.Threading.Tasks.Extensions.dll": {
+      "assemblyVersion": "4.2.0.1",
+      "fileVersion": "4.2.0.1"
+     },
+     "System.Xml.XPath.XDocument.dll": {
+      "assemblyVersion": "4.1.0.0",
+      "fileVersion": "4.1.0.0"
+     },
+     "Unity.Burst.Cecil.dll": {
+      "assemblyVersion": "0.11.4.0",
+      "fileVersion": "0.11.4.0"
+     },
+     "Unity.Burst.Cecil.Mdb.dll": {
+      "assemblyVersion": "0.11.4.0",
+      "fileVersion": "0.11.4.0"
+     },
+     "Unity.Burst.Cecil.Pdb.dll": {
+      "assemblyVersion": "0.11.4.0",
+      "fileVersion": "0.11.4.0"
+     },
+     "Unity.Burst.Cecil.Rocks.dll": {
+      "assemblyVersion": "0.11.4.0",
+      "fileVersion": "0.11.4.0"
+     },
+     "Unity.Burst.Placeholder.dll": {
+      "assemblyVersion": "1.0.0.0",
+      "fileVersion": "1.0.0.0"
+     }
+    }
+   }
+  }
+ },
+ "libraries": {
+  "bcl/1.8.27": {
+   "type": "project",
+   "serviceable": false,
+   "sha512": ""
+  }
+ }
+}

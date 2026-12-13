@@ -1,0 +1,43 @@
+--- a/src/toMetalInstruction.cpp
++++ b/src/toMetalInstruction.cpp
+@@ -705,8 +705,12 @@
+         }
+         case REFLECT_RESOURCE_DIMENSION_TEXTURE2DMSARRAY:
+         {
+-            psContext->m_Reflection.OnDiagnostics("Multisampled texture arrays not supported in Metal (in texel fetch)", 0, true);
+-            return;
++            glsl << TranslateOperand(&psInst->asOperands[1], TO_FLAG_UNSIGNED_INTEGER | TO_AUTO_EXPAND_TO_VEC2, 3 /* .xy */);
++            bcatcstr(glsl, ", ");
++            glsl << TranslateOperand(&psInst->asOperands[1], TO_FLAG_UNSIGNED_INTEGER, OPERAND_4_COMPONENT_MASK_Z); // Array slice
++            bcatcstr(glsl, ", ");
++            glsl << TranslateOperand(&psInst->asOperands[3], TO_FLAG_UNSIGNED_INTEGER, OPERAND_4_COMPONENT_MASK_X); // Sample index
++            break;
+         }
+         case REFLECT_RESOURCE_DIMENSION_TEXTURECUBE:
+         case REFLECT_RESOURCE_DIMENSION_TEXTURECUBEARRAY:
+@@ -745,8 +749,12 @@
+         }
+         case REFLECT_RESOURCE_DIMENSION_TEXTURE2DMSARRAY:
+         {
+-            psContext->m_Reflection.OnDiagnostics("Multisampled texture arrays not supported in Metal (in texel fetch)", 0, true);
+-            return;
++            glsl << TranslateOperand(&psInst->asOperands[1], TO_FLAG_UNSIGNED_INTEGER | TO_AUTO_EXPAND_TO_VEC2, 3 /* .xy */);
++            bcatcstr(glsl, ", ");
++            glsl << TranslateOperand(&psInst->asOperands[1], TO_FLAG_UNSIGNED_INTEGER, OPERAND_4_COMPONENT_MASK_Z); // Array slice
++            bcatcstr(glsl, ", ");
++            glsl << TranslateOperand(&psInst->asOperands[3], TO_FLAG_UNSIGNED_INTEGER, OPERAND_4_COMPONENT_MASK_X); // Sample index
++            break;
+         }
+         case REFLECT_RESOURCE_DIMENSION_TEXTURE1D:
+         {
+--- a/src/toMetalOperand.cpp
++++ b/src/toMetalOperand.cpp
+@@ -834,7 +834,7 @@
+                         {
+                             // Special handling for old matrix arrays
+                             oss << "[" << fullIndexOss.str() << " / 4]";
+-                            oss << "[" << fullIndexOss.str() << " %% 4]";
++                            oss << "[" << fullIndexOss.str() << " % 4]";
+                         }
+                         else // This path is atm the default
+                         {

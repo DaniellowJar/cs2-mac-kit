@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks><TargetFramework>netstandard2.1</TargetFramework><AssemblyName>Cs2Driver</AssemblyName></PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Game;Unity.Mathematics;Colossal.Core;Colossal.Mathematics;Colossal.IO.AssetDatabase;Colossal.AssetPipeline;Unity.Entities;Unity.Collections;UnityEngine.CoreModule;UnityEngine.ScreenCaptureModule;UnityEngine.ImageConversionModule;Unity.RenderPipelines.HighDefinition.Runtime;Unity.RenderPipelines.Core.Runtime;Unity.InputSystem">
+      <HintPath>$(GameManaged)/%(Identity).dll</HintPath><Private>false</Private>
+    </Reference>
+  </ItemGroup>
+</Project>
