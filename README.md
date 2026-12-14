@@ -27,7 +27,7 @@ an unofficial compatibility project. Use it only with a copy of the game you own
 
 | | |
 |---|---|
-| **Mac** | Apple silicon (M1 or newer), 16 GB memory or more. Tested on an M1 Pro (16 GB). |
+| **Mac** | Apple silicon (M1 or newer), 16 GB memory or more. Tested on an M1 Pro (32 GB). |
 | **macOS** | macOS 15 or newer (frame generation uses MetalFX frame interpolation). |
 | **Disk** | about 120 GB free: 96 GB for your game copy, about 15 GB for the build and downloads. An external SSD works. |
 | **Steam** | Steam for Mac, installed, running and logged in with the account that owns the game. |
